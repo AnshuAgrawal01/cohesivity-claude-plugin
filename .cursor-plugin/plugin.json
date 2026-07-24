@@ -9,6 +9,7 @@
   "homepage": "https://cohesivity.ai",
   "repository": "https://github.com/AnshuAgrawal01/cohesivity-claude-plugin",
   "license": "MIT",
+  "logo": "https://cohesivity.ai/icon.svg",
   "keywords": [
     "backend",
     "infrastructure",
