@@ -1,0 +1,23 @@
+{
+  "name": "cohesivity",
+  "version": "1.0.0",
+  "description": "Provision and use Cohesivity managed backend infrastructure from Codex.",
+  "author": {
+    "name": "Cohesivity",
+    "url": "https://cohesivity.ai"
+  },
+  "homepage": "https://cohesivity.ai",
+  "repository": "https://github.com/AnshuAgrawal01/cohesivity-claude-plugin",
+  "license": "MIT",
+  "keywords": ["backend", "infrastructure", "database", "hosting", "ai", "cohesivity"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cohesivity",
+    "shortDescription": "Managed backend infrastructure for AI-built applications",
+    "longDescription": "Provision and use Cohesivity managed databases, hosting, authentication, realtime, storage, email, browser automation, and AI APIs from Codex.",
+    "developerName": "Cohesivity",
+    "category": "Developer Tools",
+    "defaultPrompt": ["Use Cohesivity for the managed backend infrastructure of this application"],
+    "brandColor": "#111827"
+  }
+}
