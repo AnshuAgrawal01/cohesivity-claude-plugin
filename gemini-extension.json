@@ -1,0 +1,5 @@
+{
+  "name": "cohesivity",
+  "version": "1.0.0",
+  "description": "Provision and use Cohesivity managed backend infrastructure from Gemini CLI."
+}
