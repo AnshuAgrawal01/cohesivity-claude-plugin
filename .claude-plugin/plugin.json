@@ -1,13 +1,13 @@
 {
   "name": "cohesivity",
-  "version": "01f65efd7816",
+  "version": "1.0.0",
   "description": "Provision and use Cohesivity managed backend infrastructure from Claude Code.",
   "author": {
     "name": "Cohesivity",
     "url": "https://cohesivity.ai"
   },
   "homepage": "https://cohesivity.ai",
-  "repository": "https://github.com/AnshuAgrawal01/cohesivity-claude-plugin",
+  "repository": "https://github.com/cohesivity-org/cohesivity-claude-plugin",
   "license": "MIT",
   "keywords": ["backend", "infrastructure", "database", "hosting", "ai", "cohesivity"]
 }

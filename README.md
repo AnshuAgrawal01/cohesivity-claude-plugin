@@ -11,7 +11,7 @@ Cohesivity is on-the-fly infrastructure built for coding agents. One HTTP API pr
 ### Claude Code
 
 ```
-/plugin install https://github.com/AnshuAgrawal01/cohesivity-claude-plugin
+/plugin install https://github.com/cohesivity-org/cohesivity-claude-plugin
 ```
 
 Manifest: `.claude-plugin/plugin.json`.

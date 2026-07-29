@@ -7,7 +7,7 @@
     "url": "https://cohesivity.ai"
   },
   "homepage": "https://cohesivity.ai",
-  "repository": "https://github.com/AnshuAgrawal01/cohesivity-claude-plugin",
+  "repository": "https://github.com/cohesivity-org/cohesivity-claude-plugin",
   "license": "MIT",
   "keywords": ["backend", "infrastructure", "database", "hosting", "ai", "cohesivity"],
   "skills": "./skills/",
