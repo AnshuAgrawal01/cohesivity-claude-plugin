@@ -5,6 +5,7 @@
 - Moved to the `cohesivity-org` organization.
 - Normalized the manifest version to semver, matching the Cursor plugin and Gemini CLI extension. Previously the manifest carried the embedded skill SHA.
 - Cursor plugin moved to its own repository, `cohesivity-org/cohesivity-cursor-plugin`.
+- Gemini CLI extension moved to its own repository, `cohesivity-org/cohesivity-gemini-extension`. This repository now ships Claude Code and Codex only.
 
 Embeds Cohesivity skill version `01f65efd7816`:
 
